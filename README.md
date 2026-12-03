@@ -1,5 +1,7 @@
 # FtzGamma — Lean 4 formalisation
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24798586.svg)](https://doi.org/10.5281/zenodo.24798586)
+
 Formal proof, in Lean 4 with Mathlib, of Conjecture 5.11 of Fu, Tang, Han and Zeng, following the note
 *Gamma-positivity of the excedance polynomial of 123-avoiding derangements* (Yassine Smara, 2026),
 [doi:10.5281/zenodo.24798526](https://doi.org/10.5281/zenodo.24798526).

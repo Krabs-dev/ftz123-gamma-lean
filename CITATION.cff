@@ -13,6 +13,8 @@ abstract: >-
   G_n(t) = sum_j gamma_{n,j} t^j (1+t)^{n-2j}, and gamma_{n,n/2} > 0 for every even n >= 2,
   that is, (-1)^{n/2} G_n(-1) > 0.
 license: Apache-2.0
+doi: 10.5281/zenodo.24798586
+repository-code: "https://github.com/Krabs-dev/ftz123-gamma-lean"
 date-released: 2026-12-03
 keywords:
   - Lean 4
