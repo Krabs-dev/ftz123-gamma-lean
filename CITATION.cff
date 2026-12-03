@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this formalisation, please cite it as below."
+title: "FtzGamma: Lean 4 formalisation of the gamma-positivity of the excedance polynomial of 123-avoiding derangements"
+type: software
+authors:
+  - family-names: Smara
+    given-names: Yassine
+    orcid: "https://orcid.org/0009-0004-2148-2202"
+abstract: >-
+  Lean 4 (Mathlib) proof of Conjecture 5.11 of Fu, Tang, Han and Zeng (Adv. in Appl. Math.
+  106 (2019), 57-95): the excedance polynomial G_n of the 123-avoiding derangements of
+  {1, ..., n} has nonnegative integer coefficients in its gamma-expansion
+  G_n(t) = sum_j gamma_{n,j} t^j (1+t)^{n-2j}, and gamma_{n,n/2} > 0 for every even n >= 2,
+  that is, (-1)^{n/2} G_n(-1) > 0.
+license: Apache-2.0
+date-released: 2026-12-03
+keywords:
+  - Lean 4
+  - Mathlib
+  - pattern avoidance
+  - derangements
+  - excedances
+  - gamma-positivity
